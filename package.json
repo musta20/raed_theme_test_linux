@@ -1,0 +1,31 @@
+{
+  "name": "salla-theme-e2e-testing",
+  "version": "1.0.0",
+  "description": "Theme-agnostic E2E testing for Salla themes - separate from main project to avoid file watching conflicts",
+  "main": "test-runner.js",
+  "scripts": {
+    "test": "node selenium-test.js",
+    "test:headed": "node selenium-test.js --headed",
+    "test:selenium": "node test-runner.js",
+    "test:selenium:headed": "node test-runner.js --headed",
+    "test:playwright": "node playwright-test.js",
+    "test:playwright:headed": "node playwright-test.js --headed",
+    "test:pw": "playwright test",
+    "test:pw:headed": "playwright test --headed",
+    "test:pw:ui": "playwright test --ui",
+    "test:report": "playwright show-report test-results/playwright-report",
+    "debug": "node debug-chrome.js",
+    "restart-chrome": "./restart-chrome-with-debug.sh",
+    "install-deps": "pnpm install"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "playwright": "^1.55.1",
+    "puppeteer-core": "^21.0.0"
+  },
+  "author": "Harir Testing",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.55.1"
+  }
+}

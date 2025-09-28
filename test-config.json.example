@@ -1,0 +1,7 @@
+{
+  "themeDir": "../harir",
+  "themeName": "harir",
+  "chromeDebugPort": 9222,
+  "testTimeout": 60000,
+  "screenshotDir": "./test-results"
+}
